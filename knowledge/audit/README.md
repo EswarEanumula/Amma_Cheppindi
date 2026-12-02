@@ -17,3 +17,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 005
 - [Inference tests and IPC](open-generative-ai-005.md): nine complete files, simulated engine, fault injection, packaging and IPC contracts. Tests not executed; remaining integration pending.
+
+## Checkpoint 006
+- [Application integration and deployment](open-generative-ai-006.md): thirteen complete files; remaining enumerated tests read, packaging, IPC, polling and reference management. Full repository audit pending.
