@@ -29,3 +29,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 009
 - [Exact geometry and capability mapping](open-generative-ai-009.md): two complete modules and catalog lines 1–400; next unread line 401. Full audit pending.
+
+## Checkpoint 010
+- [Parameter contracts and localization](open-generative-ai-010.md): six complete modules, catalog lines 401–800; next unread line 801. Full audit pending.
