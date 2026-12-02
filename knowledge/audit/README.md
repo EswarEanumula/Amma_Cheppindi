@@ -59,3 +59,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 019
 - [Lip-sync orchestration and transparent assets](open-generative-ai-019.md): one complete file, catalog lines 4001–4400; next unread line 4401. Full audit pending.
+
+## Checkpoint 020
+- [Shared API, persistence and localization](open-generative-ai-020.md): three complete files, catalog lines 4401–4800; next unread line 4801. Full audit pending.
