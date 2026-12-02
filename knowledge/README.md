@@ -14,3 +14,6 @@ Existing produce.py, n8n and CI remain unchanged. No external code or models ins
 These preserve actual lessons and proposed implementations, with provenance and evidence limits. They are not complete upstream source archives.
 
 - [Anil-matcha engineering lessons](engineering/anil-matcha.md) and [repository inventory](anil-matcha-index.md)
+
+## Deep source audit
+[Coverage ledger and checkpoints](audit/README.md) — tracks actual reviewed files and outstanding work.

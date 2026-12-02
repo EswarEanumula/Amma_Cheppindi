@@ -1,0 +1,6 @@
+# Exhaustive research coverage ledger
+Scope: historical repository-index.md and anil-matcha-index.md (687 reference entries, not verified unique), plus named upstreams. Prior notes remain valid only at their stated evidence depth. Full review is NOT complete. Track each repository's pinned commit, tree, file path, blob hash, line ranges, status, findings and exclusions. Binary assets cannot be reviewed line by line; generated/vendor files require explicit classification, not silent exclusion. Never execute untrusted code or copy whole upstream repositories into this public repo without license review. Preserve original technical explanations, formulas, tests and provenance.
+## Checkpoints
+- 001: [handdraw-story-video](handdraw-story-video.md) — eight complete text files reviewed, remaining files listed; no execution.
+## Pending
+All other repositories require coverage reconciliation and deeper review. Existing engineering notes are not proof of full line coverage. Next priorities: complete handdraw text files, Open-Generative-AI, OpenChatCut, video-production-buddy, then other relevant media/AI repos, FlashML and Karpathy. Inventory remaining repos and record explicit exclusions/access failures. No background job is running.
