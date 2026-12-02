@@ -47,3 +47,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 015
 - [Seedance selection and resolution preservation](open-generative-ai-015.md): two complete modules, catalog lines 2401–2800; next unread line 2801. Grouped provider modules reviewed; full audit pending.
+
+## Checkpoint 016
+- [Studio controls and error handling](open-generative-ai-016.md): six complete files, catalog lines 2801–3200; next unread line 3201. Full audit pending.
