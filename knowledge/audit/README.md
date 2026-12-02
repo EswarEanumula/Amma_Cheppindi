@@ -56,3 +56,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 018
 - [Audio production and localization](open-generative-ai-018.md): five complete files, catalog lines 3601–4000; next unread line 4001. Full audit pending.
+
+## Checkpoint 019
+- [Lip-sync orchestration and transparent assets](open-generative-ai-019.md): one complete file, catalog lines 4001–4400; next unread line 4401. Full audit pending.
