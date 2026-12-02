@@ -119,3 +119,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 039
 - [Complete layer editor and catalog helpers](open-generative-ai-039.md): LayersStudio.jsx lines3401–EOF, catalog lines12001–12400; next unread catalog line12401. Full audit pending.
+
+## Checkpoint 040
+- [Complete WorkflowStudio review](open-generative-ai-040.md): WorkflowStudio.jsx lines1–EOF, catalog lines12401–12800; next unread catalog line12801. WorkflowUI internals pending.
