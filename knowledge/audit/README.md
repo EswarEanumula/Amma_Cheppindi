@@ -20,3 +20,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 006
 - [Application integration and deployment](open-generative-ai-006.md): thirteen complete files; remaining enumerated tests read, packaging, IPC, polling and reference management. Full repository audit pending.
+
+## Checkpoint 007
+- [Media adapters and deployment](open-generative-ai-007.md): five complete files, cloud capability mapping, history safety, packaging risks. Remaining renderer/configuration audit pending.
