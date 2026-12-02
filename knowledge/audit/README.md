@@ -137,3 +137,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 045
 - [Complete node editor, cost hook and utility catalog](open-generative-ai-045.md): three complete files. Catalog line12801 unchanged.
+
+## Checkpoint 046
+- [Scoped state and trustworthy previews](open-generative-ai-046.md): five complete pinned components; next PromptConcate, VideoCombiner, UploadNode. Catalog unchanged.
