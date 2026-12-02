@@ -116,3 +116,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 038
 - [Grading controls and conditional frame budgets](open-generative-ai-038.md): LayersStudio.jsx lines2651–3400, catalog lines11601–12000; next unread lines3401 and12001. Full audit pending.
+
+## Checkpoint 039
+- [Complete layer editor and catalog helpers](open-generative-ai-039.md): LayersStudio.jsx lines3401–EOF, catalog lines12001–12400; next unread catalog line12401. Full audit pending.
