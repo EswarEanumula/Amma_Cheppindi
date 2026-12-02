@@ -86,3 +86,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 028
 - [Complete VideoStudio review](open-generative-ai-028.md): VideoStudio.jsx completed, catalog lines7601–8000; next catalog line8001 and shared controls. Full audit pending.
+
+## Checkpoint 029
+- [Shared prompt controls and keyboard navigation](open-generative-ai-029.md): two complete files, catalog lines8001–8400; next unread line8401. Full audit pending.
