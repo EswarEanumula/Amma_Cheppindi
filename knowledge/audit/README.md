@@ -92,3 +92,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 030
 - [Schema-driven model controls](open-generative-ai-030.md): three complete files, catalog lines8401–8800; next unread line8801. Full audit pending.
+
+## Checkpoint 031
+- [Cinematic direction and camera state](open-generative-ai-031.md): CinemaStudio.jsx lines1–800, catalog lines8801–9200; next unread lines801 and9201. Full audit pending.
