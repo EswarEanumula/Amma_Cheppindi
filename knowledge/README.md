@@ -6,3 +6,9 @@ Existing produce.py, n8n and CI remain unchanged. No external code or models ins
 
 ## Source links
 [Complete repository source index](repository-index.md) — historical inventory and direct links for future research.
+
+## Durable engineering notes (read without upstream access)
+- [Video production and animation](engineering/video-production.md)
+- [AI intelligence and controlled learning](engineering/ai-learning.md)
+- [Local generation, scheduling and quality checks](engineering/local-video.md)
+These preserve actual lessons and proposed implementations, with provenance and evidence limits. They are not complete upstream source archives.
