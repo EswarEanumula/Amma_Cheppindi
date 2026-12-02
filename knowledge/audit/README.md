@@ -113,3 +113,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 037
 - [Layer inspection and upscale planning](open-generative-ai-037.md): LayersStudio.jsx lines1901–2650, catalog lines11201–11600; next unread lines2651 and11601. Full audit pending.
+
+## Checkpoint 038
+- [Grading controls and conditional frame budgets](open-generative-ai-038.md): LayersStudio.jsx lines2651–3400, catalog lines11601–12000; next unread lines3401 and12001. Full audit pending.
