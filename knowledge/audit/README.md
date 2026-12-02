@@ -110,3 +110,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 036
 - [Compositing and export parity](open-generative-ai-036.md): LayersStudio.jsx lines1151–1900, catalog lines10801–11200; next unread lines1901 and11201. Full audit pending.
+
+## Checkpoint 037
+- [Layer inspection and upscale planning](open-generative-ai-037.md): LayersStudio.jsx lines1901–2650, catalog lines11201–11600; next unread lines2651 and11601. Full audit pending.
