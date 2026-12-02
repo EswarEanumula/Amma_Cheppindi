@@ -104,3 +104,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 034
 - [Complete motion-control review](open-generative-ai-034.md): MotionControlStudio.jsx lines1001–EOF, catalog lines10001–10400; next unread catalog line10401. Full audit pending.
+
+## Checkpoint 035
+- [Layer editing and reproducible grading](open-generative-ai-035.md): LayersStudio.jsx lines1–1150, catalog lines10401–10800; next unread lines1151 and10801. Full audit pending.
