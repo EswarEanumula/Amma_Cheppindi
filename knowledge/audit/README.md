@@ -32,3 +32,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 010
 - [Parameter contracts and localization](open-generative-ai-010.md): six complete modules, catalog lines 401–800; next unread line 801. Full audit pending.
+
+## Checkpoint 011
+- [Video selection and compatibility](open-generative-ai-011.md): four complete modules, catalog lines 801–1200; next unread line 1201. Full audit pending.
