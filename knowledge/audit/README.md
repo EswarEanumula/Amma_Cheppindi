@@ -134,3 +134,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 044
 - [Atomic graph edits and schema-driven inspector](open-generative-ai-044.md): pinned NodeFlow.jsx lines1801–2700; resume2701. Catalog unchanged.
+
+## Checkpoint 045
+- [Complete node editor, cost hook and utility catalog](open-generative-ai-045.md): three complete files. Catalog line12801 unchanged.
