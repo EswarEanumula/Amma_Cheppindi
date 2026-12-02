@@ -89,3 +89,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 029
 - [Shared prompt controls and keyboard navigation](open-generative-ai-029.md): two complete files, catalog lines8001–8400; next unread line8401. Full audit pending.
+
+## Checkpoint 030
+- [Schema-driven model controls](open-generative-ai-030.md): three complete files, catalog lines8401–8800; next unread line8801. Full audit pending.
