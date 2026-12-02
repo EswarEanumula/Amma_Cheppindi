@@ -83,3 +83,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 027
 - [Continuation and production history UI](open-generative-ai-027.md): VideoStudio.jsx lines2301–3100 (partial), catalog lines7201–7600; next unread lines3101 and7601. Full audit pending.
+
+## Checkpoint 028
+- [Complete VideoStudio review](open-generative-ai-028.md): VideoStudio.jsx completed, catalog lines7601–8000; next catalog line8001 and shared controls. Full audit pending.
