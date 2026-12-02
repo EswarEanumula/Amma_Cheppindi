@@ -50,3 +50,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 016
 - [Studio controls and error handling](open-generative-ai-016.md): six complete files, catalog lines 2801–3200; next unread line 3201. Full audit pending.
+
+## Checkpoint 017
+- [Shared prompt composer and workflow boundaries](open-generative-ai-017.md): six complete files, catalog lines 3201–3600; next unread line 3601. Full audit pending.
