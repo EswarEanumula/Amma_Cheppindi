@@ -122,3 +122,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 040
 - [Complete WorkflowStudio review](open-generative-ai-040.md): WorkflowStudio.jsx lines1–EOF, catalog lines12401–12800; next unread catalog line12801. WorkflowUI internals pending.
+
+## Checkpoint 041
+- [Vibe-Workflow dependency and cloud boundary](open-generative-ai-041.md): four parent files and six pinned dependency files complete. Next NodeFlow.jsx; catalog line12801 unchanged.
