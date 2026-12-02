@@ -23,3 +23,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 007
 - [Media adapters and deployment](open-generative-ai-007.md): five complete files, cloud capability mapping, history safety, packaging risks. Remaining renderer/configuration audit pending.
+
+## Checkpoint 008
+- [Recovery, assets, prompts and transfer boundaries](open-generative-ai-008.md): thirteen complete files, three pinned submodule references, actual large model catalog identified but not read. Remaining audit pending.
