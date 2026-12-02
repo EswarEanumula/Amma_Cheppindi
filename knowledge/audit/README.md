@@ -128,3 +128,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 042
 - [Typed graph edges and safe architect edits](open-generative-ai-042.md): server main.py complete, pinned NodeFlow.jsx lines1–950; resume951. Catalog unchanged.
+
+## Checkpoint 043
+- [Execution snapshots and status reconciliation](open-generative-ai-043.md): pinned NodeFlow.jsx lines951–1800; resume1801. Catalog unchanged.
