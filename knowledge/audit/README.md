@@ -41,3 +41,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 013
 - [Model families and provider adapters](open-generative-ai-013.md): five complete modules, catalog lines 1601–2000; next unread line 2001. Full audit pending.
+
+## Checkpoint 014
+- [Provider constraints and generation lineage](open-generative-ai-014.md): fourteen complete files, catalog lines 2001–2400; next unread line 2401. Full audit pending.
