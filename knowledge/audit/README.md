@@ -14,3 +14,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 004
 - [Core local inference modules](open-generative-ai-004.md): five complete files; all 12 electron/lib modules now read across 003–004. Tests and remaining repository pending.
+
+## Checkpoint 005
+- [Inference tests and IPC](open-generative-ai-005.md): nine complete files, simulated engine, fault injection, packaging and IPC contracts. Tests not executed; remaining integration pending.
