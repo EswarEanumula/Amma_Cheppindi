@@ -35,3 +35,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 011
 - [Video selection and compatibility](open-generative-ai-011.md): four complete modules, catalog lines 801–1200; next unread line 1201. Full audit pending.
+
+## Checkpoint 012
+- [Workflow contracts and LTX adapters](open-generative-ai-012.md): three complete modules, partial modelFamilies.js, catalog lines 1201–1600; next unread catalog line 1601. Full audit pending.
