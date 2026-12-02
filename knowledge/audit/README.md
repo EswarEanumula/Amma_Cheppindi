@@ -68,3 +68,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 022
 - [Asset selection and model discovery](open-generative-ai-022.md): ImageStudio.jsx lines 441–1080 (partial), catalog lines 5201–5600; next unread lines 1081 and 5601. Full audit pending.
+
+## Checkpoint 023
+- [Image batch reliability and model switching](open-generative-ai-023.md): ImageStudio.jsx completed, catalog lines5601–6000; next VideoStudio.jsx and catalog line6001. Full audit pending.
