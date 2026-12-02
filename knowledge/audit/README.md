@@ -98,3 +98,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 032
 - [Complete CinemaStudio review](open-generative-ai-032.md): CinemaStudio.jsx lines801–EOF, catalog lines9201–9600; next unread catalog line9601. Full audit pending.
+
+## Checkpoint 033
+- [Motion transfer and reusable motion assets](open-generative-ai-033.md): MotionControlStudio.jsx lines1–1000, catalog lines9601–10000; next unread lines1001 and10001. Full audit pending.
