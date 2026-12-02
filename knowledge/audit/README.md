@@ -131,3 +131,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 043
 - [Execution snapshots and status reconciliation](open-generative-ai-043.md): pinned NodeFlow.jsx lines951–1800; resume1801. Catalog unchanged.
+
+## Checkpoint 044
+- [Atomic graph edits and schema-driven inspector](open-generative-ai-044.md): pinned NodeFlow.jsx lines1801–2700; resume2701. Catalog unchanged.
