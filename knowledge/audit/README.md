@@ -44,3 +44,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 014
 - [Provider constraints and generation lineage](open-generative-ai-014.md): fourteen complete files, catalog lines 2001–2400; next unread line 2401. Full audit pending.
+
+## Checkpoint 015
+- [Seedance selection and resolution preservation](open-generative-ai-015.md): two complete modules, catalog lines 2401–2800; next unread line 2801. Grouped provider modules reviewed; full audit pending.
