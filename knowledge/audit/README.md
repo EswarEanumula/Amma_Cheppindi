@@ -4,3 +4,7 @@ Scope: historical repository-index.md and anil-matcha-index.md (687 reference en
 - 001: [handdraw-story-video](handdraw-story-video.md) — eight complete text files reviewed, remaining files listed; no execution.
 ## Pending
 All other repositories require coverage reconciliation and deeper review. Existing engineering notes are not proof of full line coverage. Next priorities: complete handdraw text files, Open-Generative-AI, OpenChatCut, video-production-buddy, then other relevant media/AI repos, FlashML and Karpathy. Inventory remaining repos and record explicit exclusions/access failures. No background job is running.
+
+## Checkpoint 002
+- Handdraw: all 22 enumerated text paths read across checkpoints; three binary images excluded, no single-snapshot verification.
+- [Priority source review](priority-source-002.md): six complete files across Video Production Buddy and OpenChatCut; three large repository trees inventoried. Remaining exhaustive work pending.

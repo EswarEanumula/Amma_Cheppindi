@@ -22,3 +22,21 @@ one_click.py generates eight scenes from configured chat API or generic fallback
 MIT source license verified; numpy>=1.24, opencv-python>=4.8, requests>=2.31 are lower bounds, not locked. GSAP, HyperFrames, model weights, BGM and assets need independent license checks. Pin reviewed versions; no install or execution in this audit.
 ## Proposed acceptance gate
 One approved illustration per scene, exact pixel alignment, no network during local render, approved Telugu narration and captions, scene timing fits speech, all masks and final frames checked, decode and audio verified. This is an additional illustrated format, not full character motion.
+
+## Checkpoint 002 — remaining text coverage
+Tree 13bd9dc3cf77c0144404d8db79d72a1e5075374e, nontruncated, 22 text blobs and three binary images. Remaining 14 text files read in full:
+- .gitignore 5d60c6bd21598e039d770445725b08ab03b7440f
+- README.md 396d98540ba21ef4f084dae1d1eff6dce9d3f329
+- agents/openai.yaml 61944853842204430cd8f7d95065c20c3d54bbc9
+- assets/audio/.gitkeep and assets/images/.gitkeep 8b137891791fe96927ad78e64b0aad7bded08bdc
+- config.atlascloud.example.json 58f86c1ece43aa097122e2fbfe59026266827d65
+- config.example.json bc4d39b578486934549859bf5122215cf6b381f2
+- docs/image-generation.md fa1deb6d88118490225ea7d33c464b0a21b73870
+- docs/prompts.md 302040ab9693e2f2a6df1eb3c1d1d30c505dc6e2
+- docs/usage.md 20f504f33f989c3f70ad3073f0c06e102fea9d0d
+- examples/soy-milk-at-4am/README.md 66d59ec96220d972d0271718707a1d57a43da17d
+- examples/soy-milk-at-4am/story.json 80583505f12660e682b373266103b49209a49872
+- templates/story-template.json 086dddc7e25be7f7afe8676972d805e76ece702c
+- templates/style-prompt.txt 0d16201a2c7a40aefc6e216214c1a644873fc026
+Binary exclusions: examples/soy-milk-at-4am/assets/images/scene-01-color.png, scene-01-line.png, examples/soy-milk-at-4am/preview.jpg. Not visually inspected. All enumerated text paths reviewed across two checkpoints, not verified as a single immutable snapshot. No tests run.
+Additional lessons: stable style prefix plus scene variables (place/time, cast, action, prop, anchors, framing, visible emotional outcome), negative constraints against malformed anatomy, crowding and generated captions. Maintain separate approved character/style references, review each scene before dependent generation; previous scene alone can accumulate drift. Config separates image and story providers, environment key aliases, model-specific parameters, local asset paths. Language field exists but source uses hardcoded Chinese; do not assume localization support. README recommends Python 3.10+, Node18+, FFmpeg, GSAP3 and HyperFrames; pin versions after review. Example is incomplete (tree only one image pair despite documentation claiming three scenes); cannot use as runnable full fixture. Documentation says no overwrite but code writes existing paths; dry run text API issue remains. Ignore rules cover root assets and common media extensions but not all nested generated PNGs or runs; use explicit allowlisted commits, secret scanning and private asset directories. Preserve source attribution and independent asset rights.
