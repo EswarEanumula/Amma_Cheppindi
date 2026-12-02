@@ -38,3 +38,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 012
 - [Workflow contracts and LTX adapters](open-generative-ai-012.md): three complete modules, partial modelFamilies.js, catalog lines 1201–1600; next unread catalog line 1601. Full audit pending.
+
+## Checkpoint 013
+- [Model families and provider adapters](open-generative-ai-013.md): five complete modules, catalog lines 1601–2000; next unread line 2001. Full audit pending.
