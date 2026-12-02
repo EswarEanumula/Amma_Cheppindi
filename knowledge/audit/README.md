@@ -95,3 +95,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 031
 - [Cinematic direction and camera state](open-generative-ai-031.md): CinemaStudio.jsx lines1–800, catalog lines8801–9200; next unread lines801 and9201. Full audit pending.
+
+## Checkpoint 032
+- [Complete CinemaStudio review](open-generative-ai-032.md): CinemaStudio.jsx lines801–EOF, catalog lines9201–9600; next unread catalog line9601. Full audit pending.
