@@ -65,3 +65,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 021
 - [Image reference contracts and upload state](open-generative-ai-021.md): three complete files, ImageStudio.jsx lines 1–440 (partial), catalog lines 4801–5200; next unread lines 441 and 5201 respectively. Full audit pending.
+
+## Checkpoint 022
+- [Asset selection and model discovery](open-generative-ai-022.md): ImageStudio.jsx lines 441–1080 (partial), catalog lines 5201–5600; next unread lines 1081 and 5601. Full audit pending.
