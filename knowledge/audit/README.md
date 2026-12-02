@@ -11,3 +11,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 003
 - [Open Generative AI local inference foundations](open-generative-ai-003.md): eleven complete files (seven modules, four tests), source hashes, model defaults, progress algorithms and risks. Full repository audit pending.
+
+## Checkpoint 004
+- [Core local inference modules](open-generative-ai-004.md): five complete files; all 12 electron/lib modules now read across 003–004. Tests and remaining repository pending.
