@@ -26,3 +26,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 008
 - [Recovery, assets, prompts and transfer boundaries](open-generative-ai-008.md): thirteen complete files, three pinned submodule references, actual large model catalog identified but not read. Remaining audit pending.
+
+## Checkpoint 009
+- [Exact geometry and capability mapping](open-generative-ai-009.md): two complete modules and catalog lines 1–400; next unread line 401. Full audit pending.
