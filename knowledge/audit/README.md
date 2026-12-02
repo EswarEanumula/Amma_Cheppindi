@@ -8,3 +8,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 ## Checkpoint 002
 - Handdraw: all 22 enumerated text paths read across checkpoints; three binary images excluded, no single-snapshot verification.
 - [Priority source review](priority-source-002.md): six complete files across Video Production Buddy and OpenChatCut; three large repository trees inventoried. Remaining exhaustive work pending.
+
+## Checkpoint 003
+- [Open Generative AI local inference foundations](open-generative-ai-003.md): eleven complete files (seven modules, four tests), source hashes, model defaults, progress algorithms and risks. Full repository audit pending.
