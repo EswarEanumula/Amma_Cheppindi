@@ -62,3 +62,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 020
 - [Shared API, persistence and localization](open-generative-ai-020.md): three complete files, catalog lines 4401–4800; next unread line 4801. Full audit pending.
+
+## Checkpoint 021
+- [Image reference contracts and upload state](open-generative-ai-021.md): three complete files, ImageStudio.jsx lines 1–440 (partial), catalog lines 4801–5200; next unread lines 441 and 5201 respectively. Full audit pending.
