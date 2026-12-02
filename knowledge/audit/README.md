@@ -101,3 +101,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 033
 - [Motion transfer and reusable motion assets](open-generative-ai-033.md): MotionControlStudio.jsx lines1–1000, catalog lines9601–10000; next unread lines1001 and10001. Full audit pending.
+
+## Checkpoint 034
+- [Complete motion-control review](open-generative-ai-034.md): MotionControlStudio.jsx lines1001–EOF, catalog lines10001–10400; next unread catalog line10401. Full audit pending.
