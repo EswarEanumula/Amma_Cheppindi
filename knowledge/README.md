@@ -1,0 +1,5 @@
+# Amma Cheppindi knowledge base
+Updated 2026-12-01. Original synthesis of research, not an installed or benchmarked system.
+Mission: original age-appropriate Telugu animated stories teaching values and manners, with future multilingual reuse. Prefer local, privacy-preserving production and no per-generation fees where feasible. Hardware, electricity and storage still cost money.
+Start with [production skill](../skills/amma-cheppindi-video/SKILL.md), [research register](research.md), [FlashML review](flashml.md), and [implementation roadmap](roadmap.md).
+Existing produce.py, n8n and CI remain unchanged. No external code or models installed by this documentation update.
