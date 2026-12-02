@@ -71,3 +71,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 023
 - [Image batch reliability and model switching](open-generative-ai-023.md): ImageStudio.jsx completed, catalog lines5601–6000; next VideoStudio.jsx and catalog line6001. Full audit pending.
+
+## Checkpoint 024
+- [Video reference controls and Wan catalog](open-generative-ai-024.md): VideoStudio.jsx lines1–700 (partial), catalog lines6001–6400; next unread lines701 and6401. Full audit pending.
