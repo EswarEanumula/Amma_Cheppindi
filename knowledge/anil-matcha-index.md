@@ -1,0 +1,338 @@
+# Anil-matcha repository inventory
+2026-12-01. 335 unique search results across four pages (last page 35). All entries triaged by name; only marked entries had README excerpts read. No claim of complete source audit. Categories are tentative, not verified descriptions.
+
+- [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) — README excerpt reviewed; see engineering notes
+- [suparagent](https://github.com/Anil-matcha/suparagent) — General engineering or unrelated candidate; name-level triage only
+- [AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) — README excerpt reviewed; see engineering notes
+- [awesome-open-source-saas-alternatives](https://github.com/Anil-matcha/awesome-open-source-saas-alternatives) — Discovery or learning candidate; contents not verified
+- [Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Uncensored-AI-API](https://github.com/Anil-matcha/Uncensored-AI-API) — Excluded or restricted-use; not a child-content dependency
+- [open-genjutsu](https://github.com/Anil-matcha/open-genjutsu) — Media candidate; prioritize relevant README/source review
+- [awesome-agent-apis](https://github.com/Anil-matcha/awesome-agent-apis) — Discovery or learning candidate; contents not verified
+- [open-agent-connector](https://github.com/Anil-matcha/open-agent-connector) — General engineering or unrelated candidate; name-level triage only
+- [awesome-generative-ai-apps](https://github.com/Anil-matcha/awesome-generative-ai-apps) — Discovery or learning candidate; contents not verified
+- [Open-AI-Micro-Drama-Generator](https://github.com/Anil-matcha/Open-AI-Micro-Drama-Generator) — README excerpt reviewed; see engineering notes
+- [Open-AI-Design-Agent](https://github.com/Anil-matcha/Open-AI-Design-Agent) — General engineering or unrelated candidate; name-level triage only
+- [Open-AI-UGC](https://github.com/Anil-matcha/Open-AI-UGC) — General engineering or unrelated candidate; name-level triage only
+- [vox-ai-motion-graphics-generator](https://github.com/Anil-matcha/vox-ai-motion-graphics-generator) — README excerpt reviewed; see engineering notes
+- [Seedance-2-API](https://github.com/Anil-matcha/Seedance-2-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-seedance-2.5-api-prompts](https://github.com/Anil-matcha/awesome-seedance-2.5-api-prompts) — Discovery or learning candidate; contents not verified
+- [awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models) — Discovery or learning candidate; contents not verified
+- [Flux-3-Dev-API](https://github.com/Anil-matcha/Flux-3-Dev-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-flux-3-api-prompts](https://github.com/Anil-matcha/awesome-flux-3-api-prompts) — Discovery or learning candidate; contents not verified
+- [zack-d-films-ai-video-generator](https://github.com/Anil-matcha/zack-d-films-ai-video-generator) — Media candidate; prioritize relevant README/source review
+- [awesome-ai-image-models](https://github.com/Anil-matcha/awesome-ai-image-models) — Discovery or learning candidate; contents not verified
+- [awesome-grok-bot](https://github.com/Anil-matcha/awesome-grok-bot) — Discovery or learning candidate; contents not verified
+- [Wan-3.0-API](https://github.com/Anil-matcha/Wan-3.0-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Anil-matcha](https://github.com/Anil-matcha/Anil-matcha) — General engineering or unrelated candidate; name-level triage only
+- [open-character-ai](https://github.com/Anil-matcha/open-character-ai) — README excerpt reviewed; see engineering notes
+- [Kling-4.0-Flash-API](https://github.com/Anil-matcha/Kling-4.0-Flash-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-ai-game-generation](https://github.com/Anil-matcha/awesome-ai-game-generation) — Discovery or learning candidate; contents not verified
+- [awesome-vibecoded-saas](https://github.com/Anil-matcha/awesome-vibecoded-saas) — Discovery or learning candidate; contents not verified
+- [MiniMax-H3-API](https://github.com/Anil-matcha/MiniMax-H3-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [ai-clipping-comfyui](https://github.com/Anil-matcha/ai-clipping-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [Nano-Banana-2.1-API](https://github.com/Anil-matcha/Nano-Banana-2.1-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [seedance2-comfyui](https://github.com/Anil-matcha/seedance2-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [AI-Voice-Agent](https://github.com/Anil-matcha/AI-Voice-Agent) — Media candidate; prioritize relevant README/source review
+- [ai-creator-academy](https://github.com/Anil-matcha/ai-creator-academy) — Discovery or learning candidate; contents not verified
+- [open-agent-email](https://github.com/Anil-matcha/open-agent-email) — General engineering or unrelated candidate; name-level triage only
+- [open-ai-agents-hub](https://github.com/Anil-matcha/open-ai-agents-hub) — General engineering or unrelated candidate; name-level triage only
+- [awesome-uncensored-ai-video-models](https://github.com/Anil-matcha/awesome-uncensored-ai-video-models) — Excluded or restricted-use; not a child-content dependency
+- [awesome-minimax-h3-prompts](https://github.com/Anil-matcha/awesome-minimax-h3-prompts) — Discovery or learning candidate; contents not verified
+- [Awesome-GPT-Image-2-API-Prompts](https://github.com/Anil-matcha/Awesome-GPT-Image-2-API-Prompts) — Discovery or learning candidate; contents not verified
+- [open-grok-bot](https://github.com/Anil-matcha/open-grok-bot) — General engineering or unrelated candidate; name-level triage only
+- [ai](https://github.com/Anil-matcha/ai) — General engineering or unrelated candidate; name-level triage only
+- [gemini-omni-comfyui](https://github.com/Anil-matcha/gemini-omni-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [suno-comfyui](https://github.com/Anil-matcha/suno-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [open-claude-tag](https://github.com/Anil-matcha/open-claude-tag) — General engineering or unrelated candidate; name-level triage only
+- [AI-B-roll](https://github.com/Anil-matcha/AI-B-roll) — General engineering or unrelated candidate; name-level triage only
+- [awesome-gpt-6-astra](https://github.com/Anil-matcha/awesome-gpt-6-astra) — Discovery or learning candidate; contents not verified
+- [awesome-uncensored-ai-image-models](https://github.com/Anil-matcha/awesome-uncensored-ai-image-models) — Excluded or restricted-use; not a child-content dependency
+- [awesome-dsh-plugin](https://github.com/Anil-matcha/awesome-dsh-plugin) — Discovery or learning candidate; contents not verified
+- [awesome-uncensored-llms](https://github.com/Anil-matcha/awesome-uncensored-llms) — Excluded or restricted-use; not a child-content dependency
+- [seedance2.5-comfyui](https://github.com/Anil-matcha/seedance2.5-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-uncensored-ai-models](https://github.com/Anil-matcha/awesome-uncensored-ai-models) — Excluded or restricted-use; not a child-content dependency
+- [awesome-claude-fable-5-1](https://github.com/Anil-matcha/awesome-claude-fable-5-1) — Discovery or learning candidate; contents not verified
+- [open-larryloop](https://github.com/Anil-matcha/open-larryloop) — General engineering or unrelated candidate; name-level triage only
+- [awesome-uncensored-coding-models](https://github.com/Anil-matcha/awesome-uncensored-coding-models) — Excluded or restricted-use; not a child-content dependency
+- [open-business-agents](https://github.com/Anil-matcha/open-business-agents) — General engineering or unrelated candidate; name-level triage only
+- [awesome-minimax-music-3-prompts](https://github.com/Anil-matcha/awesome-minimax-music-3-prompts) — Discovery or learning candidate; contents not verified
+- [Veo-4-API](https://github.com/Anil-matcha/Veo-4-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-hermes-agent](https://github.com/Anil-matcha/awesome-hermes-agent) — Discovery or learning candidate; contents not verified
+- [open-ai-vibe-coding-course](https://github.com/Anil-matcha/open-ai-vibe-coding-course) — Discovery or learning candidate; contents not verified
+- [Awesome-Gemini-Omni-API-Prompts](https://github.com/Anil-matcha/Awesome-Gemini-Omni-API-Prompts) — Discovery or learning candidate; contents not verified
+- [uncensored-ai-video-generator-comfyui](https://github.com/Anil-matcha/uncensored-ai-video-generator-comfyui) — Excluded or restricted-use; not a child-content dependency
+- [awesome-jev-by-typesafe](https://github.com/Anil-matcha/awesome-jev-by-typesafe) — Discovery or learning candidate; contents not verified
+- [n8n-nodes-seedance2](https://github.com/Anil-matcha/n8n-nodes-seedance2) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-claude-fable-5](https://github.com/Anil-matcha/awesome-claude-fable-5) — Discovery or learning candidate; contents not verified
+- [Awesome-Happy-Horse-1.0-API-and-Prompt](https://github.com/Anil-matcha/Awesome-Happy-Horse-1.0-API-and-Prompt) — Discovery or learning candidate; contents not verified
+- [Spicy-AI-Video-Generator-API](https://github.com/Anil-matcha/Spicy-AI-Video-Generator-API) — Excluded or restricted-use; not a child-content dependency
+- [awesome-openclaw](https://github.com/Anil-matcha/awesome-openclaw) — Discovery or learning candidate; contents not verified
+- [wan-3.0-comfyui](https://github.com/Anil-matcha/wan-3.0-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [Awesome-GPT-5.6-API-and-Prompts](https://github.com/Anil-matcha/Awesome-GPT-5.6-API-and-Prompts) — Discovery or learning candidate; contents not verified
+- [awesome-muse-connectors](https://github.com/Anil-matcha/awesome-muse-connectors) — Discovery or learning candidate; contents not verified
+- [open-spaces](https://github.com/Anil-matcha/open-spaces) — General engineering or unrelated candidate; name-level triage only
+- [Grok-Imagine-Image-2-API](https://github.com/Anil-matcha/Grok-Imagine-Image-2-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Seedance-2.5-Spicy-API](https://github.com/Anil-matcha/Seedance-2.5-Spicy-API) — Excluded or restricted-use; not a child-content dependency
+- [free-claude-ai-video-generator](https://github.com/Anil-matcha/free-claude-ai-video-generator) — Media candidate; prioritize relevant README/source review
+- [veo3.1-comfyui](https://github.com/Anil-matcha/veo3.1-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [seedance-2.5-mcp](https://github.com/Anil-matcha/seedance-2.5-mcp) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-uncensored-ai-agents](https://github.com/Anil-matcha/awesome-uncensored-ai-agents) — Excluded or restricted-use; not a child-content dependency
+- [awesome-abliterated-llms](https://github.com/Anil-matcha/awesome-abliterated-llms) — Excluded or restricted-use; not a child-content dependency
+- [midjourney-comfyui](https://github.com/Anil-matcha/midjourney-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [midjourney-api](https://github.com/Anil-matcha/midjourney-api) — Integration candidate; check actual provider, cost, model rights and locality
+- [ai-black-friday-cyber-monday-deals](https://github.com/Anil-matcha/ai-black-friday-cyber-monday-deals) — Discovery or learning candidate; contents not verified
+- [free-claude-ai-image-generator](https://github.com/Anil-matcha/free-claude-ai-image-generator) — Media candidate; prioritize relevant README/source review
+- [Face-aging-and-race-change-with-conditional-cycle-gan](https://github.com/Anil-matcha/Face-aging-and-race-change-with-conditional-cycle-gan) — General engineering or unrelated candidate; name-level triage only
+- [LoRA-Trainer-API](https://github.com/Anil-matcha/LoRA-Trainer-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Wan-3.0-Spicy-API](https://github.com/Anil-matcha/Wan-3.0-Spicy-API) — Excluded or restricted-use; not a child-content dependency
+- [free-for-dev](https://github.com/Anil-matcha/free-for-dev) — Discovery or learning candidate; contents not verified
+- [minimax-h3-comfyui](https://github.com/Anil-matcha/minimax-h3-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [Kling-Video-API](https://github.com/Anil-matcha/Kling-Video-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Facebook-chat-bot](https://github.com/Anil-matcha/Facebook-chat-bot) — General engineering or unrelated candidate; name-level triage only
+- [claude-code-video-toolkit](https://github.com/Anil-matcha/claude-code-video-toolkit) — README excerpt reviewed; see engineering notes
+- [awesome-generative-ai](https://github.com/Anil-matcha/awesome-generative-ai) — Discovery or learning candidate; contents not verified
+- [hailuo-3.0-api](https://github.com/Anil-matcha/hailuo-3.0-api) — Integration candidate; check actual provider, cost, model rights and locality
+- [Google-Gemini-Media-API](https://github.com/Anil-matcha/Google-Gemini-Media-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Gemini-Omni-1.1-Flash-API](https://github.com/Anil-matcha/Gemini-Omni-1.1-Flash-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [minimax-music-3-comfyui](https://github.com/Anil-matcha/minimax-music-3-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-gemini-4-pro](https://github.com/Anil-matcha/awesome-gemini-4-pro) — Discovery or learning candidate; contents not verified
+- [Speaking-Engagements](https://github.com/Anil-matcha/Speaking-Engagements) — General engineering or unrelated candidate; name-level triage only
+- [OpenChatCut](https://github.com/Anil-matcha/OpenChatCut) — README excerpt reviewed; see engineering notes
+- [Orkas-VideoStudio](https://github.com/Anil-matcha/Orkas-VideoStudio) — Media candidate; prioritize relevant README/source review
+- [seedance-motion-control](https://github.com/Anil-matcha/seedance-motion-control) — Media candidate; prioritize relevant README/source review
+- [ArcReel](https://github.com/Anil-matcha/ArcReel) — Media candidate; prioritize relevant README/source review
+- [Qwen-Image-API](https://github.com/Anil-matcha/Qwen-Image-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [EIP3-Assignments](https://github.com/Anil-matcha/EIP3-Assignments) — General engineering or unrelated candidate; name-level triage only
+- [Speech-to-Text-API](https://github.com/Anil-matcha/Speech-to-Text-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [open-webui-tools](https://github.com/Anil-matcha/open-webui-tools) — General engineering or unrelated candidate; name-level triage only
+- [awesome-codex-plugins](https://github.com/Anil-matcha/awesome-codex-plugins) — Discovery or learning candidate; contents not verified
+- [monid](https://github.com/Anil-matcha/monid) — General engineering or unrelated candidate; name-level triage only
+- [marketingskills](https://github.com/Anil-matcha/marketingskills) — Discovery or learning candidate; contents not verified
+- [Magi-2-API](https://github.com/Anil-matcha/Magi-2-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Seedream-5-Pro-API](https://github.com/Anil-matcha/Seedream-5-Pro-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Nano-Banana-3-API](https://github.com/Anil-matcha/Nano-Banana-3-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Wan-3.0-Prime-API](https://github.com/Anil-matcha/Wan-3.0-Prime-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [flux-3-video-edit](https://github.com/Anil-matcha/flux-3-video-edit) — Media candidate; prioritize relevant README/source review
+- [Image-Enhancement-API](https://github.com/Anil-matcha/Image-Enhancement-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [NSFW-AI-API](https://github.com/Anil-matcha/NSFW-AI-API) — Excluded or restricted-use; not a child-content dependency
+- [Awesome-GPT-Image-2.5-API-Prompts](https://github.com/Anil-matcha/Awesome-GPT-Image-2.5-API-Prompts) — Discovery or learning candidate; contents not verified
+- [GPT-Image-3-API](https://github.com/Anil-matcha/GPT-Image-3-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-claude-code-and-skills](https://github.com/Anil-matcha/awesome-claude-code-and-skills) — Discovery or learning candidate; contents not verified
+- [Hiring-Test](https://github.com/Anil-matcha/Hiring-Test) — General engineering or unrelated candidate; name-level triage only
+- [MiniMax-Media-API](https://github.com/Anil-matcha/MiniMax-Media-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Video-Face-Swap-API](https://github.com/Anil-matcha/Video-Face-Swap-API) — Excluded or restricted-use; not a child-content dependency
+- [seedance-2-mcp](https://github.com/Anil-matcha/seedance-2-mcp) — Integration candidate; check actual provider, cost, model rights and locality
+- [Flux-Klein-API](https://github.com/Anil-matcha/Flux-Klein-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [uncensored-ai-image-generator-comfyui](https://github.com/Anil-matcha/uncensored-ai-image-generator-comfyui) — Excluded or restricted-use; not a child-content dependency
+- [MiniMax-H3-Spicy-API](https://github.com/Anil-matcha/MiniMax-H3-Spicy-API) — Excluded or restricted-use; not a child-content dependency
+- [OpenAI-API](https://github.com/Anil-matcha/OpenAI-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Seedance-2-Spicy-API](https://github.com/Anil-matcha/Seedance-2-Spicy-API) — Excluded or restricted-use; not a child-content dependency
+- [one-api](https://github.com/Anil-matcha/one-api) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-seedance-motion-control-api](https://github.com/Anil-matcha/awesome-seedance-motion-control-api) — Discovery or learning candidate; contents not verified
+- [Claude-Fable-5-2-API](https://github.com/Anil-matcha/Claude-Fable-5-2-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Deep-Learning-in-Computer-Vision](https://github.com/Anil-matcha/Deep-Learning-in-Computer-Vision) — General engineering or unrelated candidate; name-level triage only
+- [gpt-image-2-comfyui](https://github.com/Anil-matcha/gpt-image-2-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [collective-ai-tools](https://github.com/Anil-matcha/collective-ai-tools) — General engineering or unrelated candidate; name-level triage only
+- [AI-3D-Model-API](https://github.com/Anil-matcha/AI-3D-Model-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [AI-Music-API](https://github.com/Anil-matcha/AI-Music-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [AI-Photo-Effects-API](https://github.com/Anil-matcha/AI-Photo-Effects-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [AI-Character-Consistency-API](https://github.com/Anil-matcha/AI-Character-Consistency-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [ui-ux-pro-max-skill](https://github.com/Anil-matcha/ui-ux-pro-max-skill) — General engineering or unrelated candidate; name-level triage only
+- [AI-Video-Editing-API](https://github.com/Anil-matcha/AI-Video-Editing-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Video-Utilities-API](https://github.com/Anil-matcha/Video-Utilities-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Background-Remover-API](https://github.com/Anil-matcha/Background-Remover-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-dots-connectors](https://github.com/Anil-matcha/awesome-dots-connectors) — Discovery or learning candidate; contents not verified
+- [Image-to-Video-API](https://github.com/Anil-matcha/Image-to-Video-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [toolsdk-mcp-registry](https://github.com/Anil-matcha/toolsdk-mcp-registry) — General engineering or unrelated candidate; name-level triage only
+- [Seed-TTS-API](https://github.com/Anil-matcha/Seed-TTS-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [AI-Image-Editing-API](https://github.com/Anil-matcha/AI-Image-Editing-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [agentic-awesome-skills](https://github.com/Anil-matcha/agentic-awesome-skills) — Discovery or learning candidate; contents not verified
+- [awesome-ai-agent-tools](https://github.com/Anil-matcha/awesome-ai-agent-tools) — Discovery or learning candidate; contents not verified
+- [Gemini-4-Hydrogen-API](https://github.com/Anil-matcha/Gemini-4-Hydrogen-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Social-Media-API](https://github.com/Anil-matcha/Social-Media-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Image-Face-Swap-API](https://github.com/Anil-matcha/Image-Face-Swap-API) — Excluded or restricted-use; not a child-content dependency
+- [Voice-Cloning-API](https://github.com/Anil-matcha/Voice-Cloning-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [openworker](https://github.com/Anil-matcha/openworker) — General engineering or unrelated candidate; name-level triage only
+- [Video-to-Audio-API](https://github.com/Anil-matcha/Video-to-Audio-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-generative-ai-apis](https://github.com/Anil-matcha/awesome-generative-ai-apis) — Discovery or learning candidate; contents not verified
+- [Text-to-Speech-API](https://github.com/Anil-matcha/Text-to-Speech-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Awesome-GPT-Image-2.6-API-Prompts](https://github.com/Anil-matcha/Awesome-GPT-Image-2.6-API-Prompts) — Discovery or learning candidate; contents not verified
+- [Virtual-Try-On-API](https://github.com/Anil-matcha/Virtual-Try-On-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [PraisonAI](https://github.com/Anil-matcha/PraisonAI) — General engineering or unrelated candidate; name-level triage only
+- [AI-Video-API](https://github.com/Anil-matcha/AI-Video-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-opencode](https://github.com/Anil-matcha/awesome-opencode) — Discovery or learning candidate; contents not verified
+- [OpenStudio](https://github.com/Anil-matcha/OpenStudio) — README excerpt reviewed; see engineering notes
+- [Seed-Audio-API](https://github.com/Anil-matcha/Seed-Audio-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [mcp-image](https://github.com/Anil-matcha/mcp-image) — Media candidate; prioritize relevant README/source review
+- [greetatbootup](https://github.com/Anil-matcha/greetatbootup) — General engineering or unrelated candidate; name-level triage only
+- [AI-Avatar-Lipsync-API](https://github.com/Anil-matcha/AI-Avatar-Lipsync-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Image-Upscaler-API](https://github.com/Anil-matcha/Image-Upscaler-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [YOLOv2](https://github.com/Anil-matcha/YOLOv2) — General engineering or unrelated candidate; name-level triage only
+- [MoneyPrinterTurbo](https://github.com/Anil-matcha/MoneyPrinterTurbo) — General engineering or unrelated candidate; name-level triage only
+- [flux-3-video-upscaler](https://github.com/Anil-matcha/flux-3-video-upscaler) — Media candidate; prioritize relevant README/source review
+- [ai-shortVideo-pipeline](https://github.com/Anil-matcha/ai-shortVideo-pipeline) — README excerpt reviewed; see engineering notes
+- [flux-3-omni](https://github.com/Anil-matcha/flux-3-omni) — General engineering or unrelated candidate; name-level triage only
+- [Watermark-Remover-API](https://github.com/Anil-matcha/Watermark-Remover-API) — Excluded or restricted-use; not a child-content dependency
+- [Video-Upscaler-API](https://github.com/Anil-matcha/Video-Upscaler-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [qwen-uncensored](https://github.com/Anil-matcha/qwen-uncensored) — Excluded or restricted-use; not a child-content dependency
+- [Action_Recognition](https://github.com/Anil-matcha/Action_Recognition) — General engineering or unrelated candidate; name-level triage only
+- [AI-Video-Effects-API](https://github.com/Anil-matcha/AI-Video-Effects-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Product-Photography-API](https://github.com/Anil-matcha/Product-Photography-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [flux-3-comfyui](https://github.com/Anil-matcha/flux-3-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-gemini-4-carbon](https://github.com/Anil-matcha/awesome-gemini-4-carbon) — Discovery or learning candidate; contents not verified
+- [HeliosGen](https://github.com/Anil-matcha/HeliosGen) — General engineering or unrelated candidate; name-level triage only
+- [pipedream](https://github.com/Anil-matcha/pipedream) — General engineering or unrelated candidate; name-level triage only
+- [deepagents](https://github.com/Anil-matcha/deepagents) — General engineering or unrelated candidate; name-level triage only
+- [Seedream-6-API](https://github.com/Anil-matcha/Seedream-6-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Marinara-Engine](https://github.com/Anil-matcha/Marinara-Engine) — General engineering or unrelated candidate; name-level triage only
+- [awesome-mcp-servers-3](https://github.com/Anil-matcha/awesome-mcp-servers-3) — Discovery or learning candidate; contents not verified
+- [llama-uncensored](https://github.com/Anil-matcha/llama-uncensored) — Excluded or restricted-use; not a child-content dependency
+- [treg](https://github.com/Anil-matcha/treg) — General engineering or unrelated candidate; name-level triage only
+- [awesome-public-mcp-servers](https://github.com/Anil-matcha/awesome-public-mcp-servers) — Discovery or learning candidate; contents not verified
+- [TinyImagenet-EIP3](https://github.com/Anil-matcha/TinyImagenet-EIP3) — Media candidate; prioritize relevant README/source review
+- [FB-python](https://github.com/Anil-matcha/FB-python) — General engineering or unrelated candidate; name-level triage only
+- [Natural-Language-Processing---Coursera-Advanced-Machine-Learning](https://github.com/Anil-matcha/Natural-Language-Processing---Coursera-Advanced-Machine-Learning) — Discovery or learning candidate; contents not verified
+- [genblaze](https://github.com/Anil-matcha/genblaze) — General engineering or unrelated candidate; name-level triage only
+- [cno_django](https://github.com/Anil-matcha/cno_django) — General engineering or unrelated candidate; name-level triage only
+- [pipecat](https://github.com/Anil-matcha/pipecat) — General engineering or unrelated candidate; name-level triage only
+- [seedance-3-mcp](https://github.com/Anil-matcha/seedance-3-mcp) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-ai-video](https://github.com/Anil-matcha/awesome-ai-video) — Discovery or learning candidate; contents not verified
+- [Flowise](https://github.com/Anil-matcha/Flowise) — General engineering or unrelated candidate; name-level triage only
+- [CMDPlayer](https://github.com/Anil-matcha/CMDPlayer) — General engineering or unrelated candidate; name-level triage only
+- [Social-Media-Scraper-API](https://github.com/Anil-matcha/Social-Media-Scraper-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [hypit](https://github.com/Anil-matcha/hypit) — General engineering or unrelated candidate; name-level triage only
+- [multix-cli](https://github.com/Anil-matcha/multix-cli) — General engineering or unrelated candidate; name-level triage only
+- [Pedestrian-distancing](https://github.com/Anil-matcha/Pedestrian-distancing) — General engineering or unrelated candidate; name-level triage only
+- [langchain-course](https://github.com/Anil-matcha/langchain-course) — Discovery or learning candidate; contents not verified
+- [openai-compatible-imagegen](https://github.com/Anil-matcha/openai-compatible-imagegen) — Media candidate; prioritize relevant README/source review
+- [curated-ai-image-video](https://github.com/Anil-matcha/curated-ai-image-video) — Media candidate; prioritize relevant README/source review
+- [pose_detection_data_collector](https://github.com/Anil-matcha/pose_detection_data_collector) — General engineering or unrelated candidate; name-level triage only
+- [Financial-Data-API](https://github.com/Anil-matcha/Financial-Data-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [OpenMausBot](https://github.com/Anil-matcha/OpenMausBot) — General engineering or unrelated candidate; name-level triage only
+- [Ecommerce-Intelligence-API](https://github.com/Anil-matcha/Ecommerce-Intelligence-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-video-generation](https://github.com/Anil-matcha/awesome-video-generation) — Discovery or learning candidate; contents not verified
+- [Community-Platform](https://github.com/Anil-matcha/Community-Platform) — General engineering or unrelated candidate; name-level triage only
+- [ViMax](https://github.com/Anil-matcha/ViMax) — General engineering or unrelated candidate; name-level triage only
+- [awesome-mcp-servers](https://github.com/Anil-matcha/awesome-mcp-servers) — Discovery or learning candidate; contents not verified
+- [Black-friday-Saas-deals-2022](https://github.com/Anil-matcha/Black-friday-Saas-deals-2022) — Discovery or learning candidate; contents not verified
+- [creator-skills](https://github.com/Anil-matcha/creator-skills) — Discovery or learning candidate; contents not verified
+- [awesome-openclaw-skills](https://github.com/Anil-matcha/awesome-openclaw-skills) — Discovery or learning candidate; contents not verified
+- [KSP-IPH-2019-table30](https://github.com/Anil-matcha/KSP-IPH-2019-table30) — General engineering or unrelated candidate; name-level triage only
+- [mimo-uncensored](https://github.com/Anil-matcha/mimo-uncensored) — Excluded or restricted-use; not a child-content dependency
+- [n8n-nodes-seedance3](https://github.com/Anil-matcha/n8n-nodes-seedance3) — Integration candidate; check actual provider, cost, model rights and locality
+- [publications](https://github.com/Anil-matcha/publications) — General engineering or unrelated candidate; name-level triage only
+- [agent-skills](https://github.com/Anil-matcha/agent-skills) — Discovery or learning candidate; contents not verified
+- [Decentralized-Land-Registration](https://github.com/Anil-matcha/Decentralized-Land-Registration) — General engineering or unrelated candidate; name-level triage only
+- [awesome-ai-video-generators](https://github.com/Anil-matcha/awesome-ai-video-generators) — Discovery or learning candidate; contents not verified
+- [awesome-claude-skills](https://github.com/Anil-matcha/awesome-claude-skills) — Discovery or learning candidate; contents not verified
+- [AGI-Super-Team](https://github.com/Anil-matcha/AGI-Super-Team) — General engineering or unrelated candidate; name-level triage only
+- [SEO-API](https://github.com/Anil-matcha/SEO-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [aimother](https://github.com/Anil-matcha/aimother) — General engineering or unrelated candidate; name-level triage only
+- [suno-api](https://github.com/Anil-matcha/suno-api) — Integration candidate; check actual provider, cost, model rights and locality
+- [langchainjs](https://github.com/Anil-matcha/langchainjs) — General engineering or unrelated candidate; name-level triage only
+- [Lead-Enrichment-API](https://github.com/Anil-matcha/Lead-Enrichment-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [Gemini-4-Neon-API](https://github.com/Anil-matcha/Gemini-4-Neon-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [video-production-buddy](https://github.com/Anil-matcha/video-production-buddy) — README excerpt reviewed; see engineering notes
+- [awesome-mcp-servers-tensorblock](https://github.com/Anil-matcha/awesome-mcp-servers-tensorblock) — Discovery or learning candidate; contents not verified
+- [kimi-uncensored](https://github.com/Anil-matcha/kimi-uncensored) — Excluded or restricted-use; not a child-content dependency
+- [Opencv-ar](https://github.com/Anil-matcha/Opencv-ar) — General engineering or unrelated candidate; name-level triage only
+- [ComfyUI-Manager](https://github.com/Anil-matcha/ComfyUI-Manager) — Integration candidate; check actual provider, cost, model rights and locality
+- [OpenMontage](https://github.com/Anil-matcha/OpenMontage) — README excerpt reviewed; see engineering notes
+- [Gemini-4-Carbon-API](https://github.com/Anil-matcha/Gemini-4-Carbon-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [CoWork-OS](https://github.com/Anil-matcha/CoWork-OS) — General engineering or unrelated candidate; name-level triage only
+- [plugin-marketplace](https://github.com/Anil-matcha/plugin-marketplace) — Discovery or learning candidate; contents not verified
+- [docs](https://github.com/Anil-matcha/docs) — General engineering or unrelated candidate; name-level triage only
+- [awesome-mcp-servers-1](https://github.com/Anil-matcha/awesome-mcp-servers-1) — Discovery or learning candidate; contents not verified
+- [happyhorse-comfyui](https://github.com/Anil-matcha/happyhorse-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-codex-mcp-servers](https://github.com/Anil-matcha/awesome-codex-mcp-servers) — Discovery or learning candidate; contents not verified
+- [seedance3-comfyui](https://github.com/Anil-matcha/seedance3-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [Unet-Camvid](https://github.com/Anil-matcha/Unet-Camvid) — General engineering or unrelated candidate; name-level triage only
+- [comfy-agent-tools](https://github.com/Anil-matcha/comfy-agent-tools) — General engineering or unrelated candidate; name-level triage only
+- [glm-uncensored](https://github.com/Anil-matcha/glm-uncensored) — Excluded or restricted-use; not a child-content dependency
+- [deepseek-uncensored](https://github.com/Anil-matcha/deepseek-uncensored) — Excluded or restricted-use; not a child-content dependency
+- [awesome-ai-api-providers](https://github.com/Anil-matcha/awesome-ai-api-providers) — Discovery or learning candidate; contents not verified
+- [Spicy-AI-Image-Generator-API](https://github.com/Anil-matcha/Spicy-AI-Image-Generator-API) — Excluded or restricted-use; not a child-content dependency
+- [skills](https://github.com/Anil-matcha/skills) — Discovery or learning candidate; contents not verified
+- [gemma-uncensored](https://github.com/Anil-matcha/gemma-uncensored) — Excluded or restricted-use; not a child-content dependency
+- [Director](https://github.com/Anil-matcha/Director) — README excerpt reviewed; see engineering notes
+- [awesome-vibe-coding-resources](https://github.com/Anil-matcha/awesome-vibe-coding-resources) — Discovery or learning candidate; contents not verified
+- [abliterated-model-api](https://github.com/Anil-matcha/abliterated-model-api) — Excluded or restricted-use; not a child-content dependency
+- [HappyWan-API](https://github.com/Anil-matcha/HappyWan-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [movieReviewsAnalysis](https://github.com/Anil-matcha/movieReviewsAnalysis) — General engineering or unrelated candidate; name-level triage only
+- [QuoraBot](https://github.com/Anil-matcha/QuoraBot) — General engineering or unrelated candidate; name-level triage only
+- [awesome-mcp-servers-2](https://github.com/Anil-matcha/awesome-mcp-servers-2) — Discovery or learning candidate; contents not verified
+- [ISTE-Examly-Sessions](https://github.com/Anil-matcha/ISTE-Examly-Sessions) — General engineering or unrelated candidate; name-level triage only
+- [codev](https://github.com/Anil-matcha/codev) — General engineering or unrelated candidate; name-level triage only
+- [chatgpt-web-midjourney-proxy](https://github.com/Anil-matcha/chatgpt-web-midjourney-proxy) — General engineering or unrelated candidate; name-level triage only
+- [web_crawlers](https://github.com/Anil-matcha/web_crawlers) — General engineering or unrelated candidate; name-level triage only
+- [awesome-mcp-list](https://github.com/Anil-matcha/awesome-mcp-list) — Discovery or learning candidate; contents not verified
+- [happywan-mcp](https://github.com/Anil-matcha/happywan-mcp) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-mcp-servers-sagargupta](https://github.com/Anil-matcha/awesome-mcp-servers-sagargupta) — Discovery or learning candidate; contents not verified
+- [awesome-text-to-video](https://github.com/Anil-matcha/awesome-text-to-video) — Discovery or learning candidate; contents not verified
+- [Facenet](https://github.com/Anil-matcha/Facenet) — General engineering or unrelated candidate; name-level triage only
+- [crewAI](https://github.com/Anil-matcha/crewAI) — General engineering or unrelated candidate; name-level triage only
+- [twitterbot](https://github.com/Anil-matcha/twitterbot) — General engineering or unrelated candidate; name-level triage only
+- [openbot](https://github.com/Anil-matcha/openbot) — General engineering or unrelated candidate; name-level triage only
+- [awesome-mcp-servers-4](https://github.com/Anil-matcha/awesome-mcp-servers-4) — Discovery or learning candidate; contents not verified
+- [Awesome-Black-Friday-Cyber-Monday-deals](https://github.com/Anil-matcha/Awesome-Black-Friday-Cyber-Monday-deals) — Discovery or learning candidate; contents not verified
+- [openmausbot-teams](https://github.com/Anil-matcha/openmausbot-teams) — General engineering or unrelated candidate; name-level triage only
+- [claude-video](https://github.com/Anil-matcha/claude-video) — Media candidate; prioritize relevant README/source review
+- [functions](https://github.com/Anil-matcha/functions) — General engineering or unrelated candidate; name-level triage only
+- [rakazo](https://github.com/Anil-matcha/rakazo) — General engineering or unrelated candidate; name-level triage only
+- [Pixelle-Video](https://github.com/Anil-matcha/Pixelle-Video) — README excerpt reviewed; see engineering notes
+- [awesome-ai-coding-tools](https://github.com/Anil-matcha/awesome-ai-coding-tools) — Discovery or learning candidate; contents not verified
+- [mall_engine](https://github.com/Anil-matcha/mall_engine) — General engineering or unrelated candidate; name-level triage only
+- [hacktoberfest2018](https://github.com/Anil-matcha/hacktoberfest2018) — General engineering or unrelated candidate; name-level triage only
+- [awesome-ai-mode-api](https://github.com/Anil-matcha/awesome-ai-mode-api) — Discovery or learning candidate; contents not verified
+- [claude-ads](https://github.com/Anil-matcha/claude-ads) — General engineering or unrelated candidate; name-level triage only
+- [myexpression.github.io](https://github.com/Anil-matcha/myexpression.github.io) — General engineering or unrelated candidate; name-level triage only
+- [autogen](https://github.com/Anil-matcha/autogen) — General engineering or unrelated candidate; name-level triage only
+- [chubbyskills](https://github.com/Anil-matcha/chubbyskills) — Discovery or learning candidate; contents not verified
+- [claude-code-templates](https://github.com/Anil-matcha/claude-code-templates) — General engineering or unrelated candidate; name-level triage only
+- [awesome-image-generation](https://github.com/Anil-matcha/awesome-image-generation) — Discovery or learning candidate; contents not verified
+- [litellm](https://github.com/Anil-matcha/litellm) — General engineering or unrelated candidate; name-level triage only
+- [maskaiitd.github.io](https://github.com/Anil-matcha/maskaiitd.github.io) — General engineering or unrelated candidate; name-level triage only
+- [dynamic_chat](https://github.com/Anil-matcha/dynamic_chat) — General engineering or unrelated candidate; name-level triage only
+- [imageforge](https://github.com/Anil-matcha/imageforge) — Media candidate; prioritize relevant README/source review
+- [cybara](https://github.com/Anil-matcha/cybara) — General engineering or unrelated candidate; name-level triage only
+- [android-protips-location](https://github.com/Anil-matcha/android-protips-location) — General engineering or unrelated candidate; name-level triage only
+- [Practical-Reinforcement-Learning---Coursera-Advanced-Machine-Learning](https://github.com/Anil-matcha/Practical-Reinforcement-Learning---Coursera-Advanced-Machine-Learning) — Discovery or learning candidate; contents not verified
+- [reelmimic](https://github.com/Anil-matcha/reelmimic) — Media candidate; prioritize relevant README/source review
+- [litmus](https://github.com/Anil-matcha/litmus) — General engineering or unrelated candidate; name-level triage only
+- [Awesome-Scripts](https://github.com/Anil-matcha/Awesome-Scripts) — Discovery or learning candidate; contents not verified
+- [opencv_codes](https://github.com/Anil-matcha/opencv_codes) — General engineering or unrelated candidate; name-level triage only
+- [matchacodes](https://github.com/Anil-matcha/matchacodes) — General engineering or unrelated candidate; name-level triage only
+- [ScriptsDump](https://github.com/Anil-matcha/ScriptsDump) — General engineering or unrelated candidate; name-level triage only
+- [codex-ppt-skill](https://github.com/Anil-matcha/codex-ppt-skill) — General engineering or unrelated candidate; name-level triage only
+- [gpt-image-bridge](https://github.com/Anil-matcha/gpt-image-bridge) — Media candidate; prioritize relevant README/source review
+- [loreweaver](https://github.com/Anil-matcha/loreweaver) — General engineering or unrelated candidate; name-level triage only
+- [Style-Transfer](https://github.com/Anil-matcha/Style-Transfer) — General engineering or unrelated candidate; name-level triage only
+- [python](https://github.com/Anil-matcha/python) — General engineering or unrelated candidate; name-level triage only
+- [Hacktoberfest-2018](https://github.com/Anil-matcha/Hacktoberfest-2018) — General engineering or unrelated candidate; name-level triage only
+- [open-ai-canvas](https://github.com/Anil-matcha/open-ai-canvas) — General engineering or unrelated candidate; name-level triage only
+- [Global-Minima-Content](https://github.com/Anil-matcha/Global-Minima-Content) — General engineering or unrelated candidate; name-level triage only
+- [DenseNet](https://github.com/Anil-matcha/DenseNet) — General engineering or unrelated candidate; name-level triage only
+- [webscraping](https://github.com/Anil-matcha/webscraping) — General engineering or unrelated candidate; name-level triage only
+- [Lancemain](https://github.com/Anil-matcha/Lancemain) — General engineering or unrelated candidate; name-level triage only
+- [ESPCN](https://github.com/Anil-matcha/ESPCN) — General engineering or unrelated candidate; name-level triage only
+- [awesome-ai-proxy](https://github.com/Anil-matcha/awesome-ai-proxy) — Discovery or learning candidate; contents not verified
+- [Balio](https://github.com/Anil-matcha/Balio) — General engineering or unrelated candidate; name-level triage only
+- [happywan-comfyui](https://github.com/Anil-matcha/happywan-comfyui) — Integration candidate; check actual provider, cost, model rights and locality
+- [handdraw-story-video](https://github.com/Anil-matcha/handdraw-story-video) — README excerpt reviewed; see engineering notes
+- [newturbovid](https://github.com/Anil-matcha/newturbovid) — General engineering or unrelated candidate; name-level triage only
+- [Weavedin](https://github.com/Anil-matcha/Weavedin) — General engineering or unrelated candidate; name-level triage only
+- [denova](https://github.com/Anil-matcha/denova) — General engineering or unrelated candidate; name-level triage only
+- [helloworld](https://github.com/Anil-matcha/helloworld) — General engineering or unrelated candidate; name-level triage only
+- [nodetool](https://github.com/Anil-matcha/nodetool) — General engineering or unrelated candidate; name-level triage only
+- [Stockfish](https://github.com/Anil-matcha/Stockfish) — General engineering or unrelated candidate; name-level triage only
+- [awesome-apis](https://github.com/Anil-matcha/awesome-apis) — Discovery or learning candidate; contents not verified
+- [jarvis](https://github.com/Anil-matcha/jarvis) — General engineering or unrelated candidate; name-level triage only
+- [awesome-ai-video-tools](https://github.com/Anil-matcha/awesome-ai-video-tools) — Discovery or learning candidate; contents not verified
+- [game-creator](https://github.com/Anil-matcha/game-creator) — General engineering or unrelated candidate; name-level triage only
+- [FlatGenie](https://github.com/Anil-matcha/FlatGenie) — General engineering or unrelated candidate; name-level triage only
+- [awesome-mcp-servers-habitoai](https://github.com/Anil-matcha/awesome-mcp-servers-habitoai) — Discovery or learning candidate; contents not verified
+- [HeyGen-Avatar-6-API](https://github.com/Anil-matcha/HeyGen-Avatar-6-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [MAI-Image-2.7-API](https://github.com/Anil-matcha/MAI-Image-2.7-API) — Integration candidate; check actual provider, cost, model rights and locality
+- [awesome-remote-mcp-servers](https://github.com/Anil-matcha/awesome-remote-mcp-servers) — Discovery or learning candidate; contents not verified
+- [n8n-nodes-happywan](https://github.com/Anil-matcha/n8n-nodes-happywan) — Integration candidate; check actual provider, cost, model rights and locality

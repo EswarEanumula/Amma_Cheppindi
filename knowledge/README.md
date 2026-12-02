@@ -12,3 +12,5 @@ Existing produce.py, n8n and CI remain unchanged. No external code or models ins
 - [AI intelligence and controlled learning](engineering/ai-learning.md)
 - [Local generation, scheduling and quality checks](engineering/local-video.md)
 These preserve actual lessons and proposed implementations, with provenance and evidence limits. They are not complete upstream source archives.
+
+- [Anil-matcha engineering lessons](engineering/anil-matcha.md) and [repository inventory](anil-matcha-index.md)
