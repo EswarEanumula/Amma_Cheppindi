@@ -77,3 +77,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 025
 - [Video workflow state and compatibility planning](open-generative-ai-025.md): VideoStudio.jsx lines701–1500 (partial), catalog lines6401–6800; next unread lines1501 and6801. Full audit pending.
+
+## Checkpoint 026
+- [Media ingestion and generation dispatch](open-generative-ai-026.md): VideoStudio.jsx lines1501–2300 (partial), catalog lines6801–7200; next unread lines2301 and7201. Full audit pending.
