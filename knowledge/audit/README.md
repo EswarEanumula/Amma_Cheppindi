@@ -125,3 +125,6 @@ All other repositories require coverage reconciliation and deeper review. Existi
 
 ## Checkpoint 041
 - [Vibe-Workflow dependency and cloud boundary](open-generative-ai-041.md): four parent files and six pinned dependency files complete. Next NodeFlow.jsx; catalog line12801 unchanged.
+
+## Checkpoint 042
+- [Typed graph edges and safe architect edits](open-generative-ai-042.md): server main.py complete, pinned NodeFlow.jsx lines1–950; resume951. Catalog unchanged.
