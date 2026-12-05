@@ -1,0 +1,582 @@
+{
+  "episode": "001",
+  "title": "పంచుకుంటే పెరిగే ఆనందం",
+  "status": "draft_unrendered",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "duration": 460,
+  "shots": [
+    {
+      "id": "S001",
+      "scene": "Morning",
+      "start": 0,
+      "duration": 6,
+      "action": "House exterior; birds and leaves; slow push",
+      "dialogue": []
+    },
+    {
+      "id": "S002",
+      "scene": "Morning",
+      "start": 6,
+      "duration": 7,
+      "action": "Amma draws muggu; Chinni imitates",
+      "dialogue": [
+        {
+          "speaker": "Chinni",
+          "text": "అమ్మా! నేను కూడా వేస్తాను!"
+        },
+        {
+          "speaker": "Amma",
+          "text": "వేయమ్మా!"
+        }
+      ]
+    },
+    {
+      "id": "S003",
+      "scene": "Morning",
+      "start": 13,
+      "duration": 6,
+      "action": "Chinnu wakes slowly",
+      "dialogue": []
+    },
+    {
+      "id": "S004",
+      "scene": "Morning",
+      "start": 19,
+      "duration": 8,
+      "action": "Nanna hides toy behind back",
+      "dialogue": [
+        {
+          "speaker": "Nanna",
+          "text": "చిన్నూ! లేవరా! నీకోసం ఏం తెచ్చానో చూడు!"
+        },
+        {
+          "speaker": "Chinnu",
+          "text": "ఏంటి నాన్నా?"
+        }
+      ]
+    },
+    {
+      "id": "S005",
+      "scene": "Morning",
+      "start": 27,
+      "duration": 6,
+      "action": "Reveal wooden car; delighted reaction",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "వావ్! బొమ్మ కారు!"
+        }
+      ]
+    },
+    {
+      "id": "S006",
+      "scene": "Morning",
+      "start": 33,
+      "duration": 7,
+      "action": "Hug father",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "థాంక్యూ నాన్నా!"
+        },
+        {
+          "speaker": "Nanna",
+          "text": "ముందు పళ్ళు తోముకోరా!"
+        }
+      ]
+    },
+    {
+      "id": "S007",
+      "scene": "Morning",
+      "start": 40,
+      "duration": 10,
+      "action": "Cut after getting ready; runs to courtyard",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "అమ్మా! నా కొత్త బండి చూడు!"
+        },
+        {
+          "speaker": "Amma",
+          "text": "భలే ఉందే చిన్నూ!"
+        }
+      ]
+    },
+    {
+      "id": "S008",
+      "scene": "Conflict",
+      "start": 50,
+      "duration": 10,
+      "action": "Build road from blocks; toy wheels roll",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "బుయ్ బుయ్! బండి వస్తోంది!"
+        }
+      ]
+    },
+    {
+      "id": "S009",
+      "scene": "Conflict",
+      "start": 60,
+      "duration": 9,
+      "action": "Chinni approaches and watches",
+      "dialogue": [
+        {
+          "speaker": "Chinni",
+          "text": "అన్నయ్యా! నేను కూడా ఆడుకుంటా!"
+        }
+      ]
+    },
+    {
+      "id": "S010",
+      "scene": "Conflict",
+      "start": 69,
+      "duration": 10,
+      "action": "Chinnu pulls car close",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "ఇది నా కొత్త బండి. ఇప్పుడే ఇవ్వను."
+        }
+      ]
+    },
+    {
+      "id": "S011",
+      "scene": "Conflict",
+      "start": 79,
+      "duration": 10,
+      "action": "Chinni asks for a turn",
+      "dialogue": [
+        {
+          "speaker": "Chinni",
+          "text": "ఒక్కసారి అన్నయ్యా! జాగ్రత్తగా ఆడతాను."
+        }
+      ]
+    },
+    {
+      "id": "S012",
+      "scene": "Conflict",
+      "start": 89,
+      "duration": 9,
+      "action": "Chinnu turns away",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "వద్దు చిన్ని. నువ్వు పాడు చేస్తావు!"
+        }
+      ]
+    },
+    {
+      "id": "S013",
+      "scene": "Conflict",
+      "start": 98,
+      "duration": 12,
+      "action": "Chinni walks away; Amma notices quietly",
+      "dialogue": []
+    },
+    {
+      "id": "S014",
+      "scene": "Playing alone",
+      "start": 110,
+      "duration": 10,
+      "action": "Chinnu makes a bridge",
+      "dialogue": []
+    },
+    {
+      "id": "S015",
+      "scene": "Playing alone",
+      "start": 120,
+      "duration": 10,
+      "action": "Pretend bus driver; empty passenger seat",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "టికెట్ తీసుకోండి! బండి బయలుదేరుతోంది!"
+        }
+      ]
+    },
+    {
+      "id": "S016",
+      "scene": "Playing alone",
+      "start": 130,
+      "duration": 10,
+      "action": "Waits; looks around; no answer",
+      "dialogue": []
+    },
+    {
+      "id": "S017",
+      "scene": "Playing alone",
+      "start": 140,
+      "duration": 10,
+      "action": "Chinni draws in sand; Chinnu looks at her",
+      "dialogue": []
+    },
+    {
+      "id": "S018",
+      "scene": "Playing alone",
+      "start": 150,
+      "duration": 10,
+      "action": "Amma calls from veranda",
+      "dialogue": [
+        {
+          "speaker": "Amma",
+          "text": "చిన్నూ! చిన్ని! రండి, మామిడిపండు తిందాం!"
+        }
+      ]
+    },
+    {
+      "id": "S019",
+      "scene": "Mango",
+      "start": 160,
+      "duration": 10,
+      "action": "Amma serves equal portions; children sit safely",
+      "dialogue": []
+    },
+    {
+      "id": "S020",
+      "scene": "Mango",
+      "start": 170,
+      "duration": 10,
+      "action": "Chinnu finishes and asks",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "అమ్మా! ఇంకొంచెం మామిడిపండు కావాలి!"
+        }
+      ]
+    },
+    {
+      "id": "S021",
+      "scene": "Mango",
+      "start": 180,
+      "duration": 10,
+      "action": "Chinni offers a piece",
+      "dialogue": [
+        {
+          "speaker": "Chinni",
+          "text": "అన్నయ్యా! ఇది తీసుకో!"
+        },
+        {
+          "speaker": "Chinnu",
+          "text": "మరి నీకు?"
+        }
+      ]
+    },
+    {
+      "id": "S022",
+      "scene": "Mango",
+      "start": 190,
+      "duration": 8,
+      "action": "Chinni smiles",
+      "dialogue": [
+        {
+          "speaker": "Chinni",
+          "text": "నా దగ్గర ఇంకా ఉంది కదా!"
+        }
+      ]
+    },
+    {
+      "id": "S023",
+      "scene": "Mango",
+      "start": 198,
+      "duration": 12,
+      "action": "Amma asks gently",
+      "dialogue": [
+        {
+          "speaker": "Amma",
+          "text": "చిన్ని నీతో పంచుకుంది కదా! నీకు ఎలా అనిపించింది?"
+        },
+        {
+          "speaker": "Chinnu",
+          "text": "చాలా సంతోషంగా ఉంది అమ్మా!"
+        }
+      ]
+    },
+    {
+      "id": "S024",
+      "scene": "Mango",
+      "start": 210,
+      "duration": 10,
+      "action": "Amma explains; Chinnu glances at toy",
+      "dialogue": [
+        {
+          "speaker": "Amma",
+          "text": "మనకు ఇష్టమైనది ప్రేమగా పంచుకుంటే ఇద్దరికీ ఆనందంగా ఉంటుంది నాన్నా."
+        }
+      ]
+    },
+    {
+      "id": "S025",
+      "scene": "Reconciliation",
+      "start": 220,
+      "duration": 10,
+      "action": "Chinnu picks up car and approaches Chinni",
+      "dialogue": []
+    },
+    {
+      "id": "S026",
+      "scene": "Reconciliation",
+      "start": 230,
+      "duration": 10,
+      "action": "Kneels at her eye level",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "చిన్ని... సారీ. నీతో ఆడుకోనివ్వలేదు కదా!"
+        }
+      ]
+    },
+    {
+      "id": "S027",
+      "scene": "Reconciliation",
+      "start": 240,
+      "duration": 10,
+      "action": "Offers car; Chinni looks up",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "రా! ఇద్దరం ఆడుకుందాం."
+        },
+        {
+          "speaker": "Chinni",
+          "text": "నిజంగానా అన్నయ్యా?"
+        }
+      ]
+    },
+    {
+      "id": "S028",
+      "scene": "Reconciliation",
+      "start": 250,
+      "duration": 10,
+      "action": "Handoff; both hands and prop contact",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "అవును! ముందు నువ్వే ఆడుకో!"
+        }
+      ]
+    },
+    {
+      "id": "S029",
+      "scene": "Reconciliation",
+      "start": 260,
+      "duration": 10,
+      "action": "Sibling hug; Amma smiles",
+      "dialogue": []
+    },
+    {
+      "id": "S030",
+      "scene": "Adventure",
+      "start": 270,
+      "duration": 12,
+      "action": "Children build village; road and flowers",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "ఇక్కడ రోడ్డు వేద్దాం!"
+        },
+        {
+          "speaker": "Chinni",
+          "text": "ఇక్కడ పూలు పెడదాం!"
+        }
+      ]
+    },
+    {
+      "id": "S031",
+      "scene": "Adventure",
+      "start": 282,
+      "duration": 12,
+      "action": "Nanna joins with cardboard",
+      "dialogue": [
+        {
+          "speaker": "Nanna",
+          "text": "అరే! పెద్ద ఊరే కట్టేస్తున్నారే!"
+        }
+      ]
+    },
+    {
+      "id": "S032",
+      "scene": "Adventure",
+      "start": 294,
+      "duration": 12,
+      "action": "Together build bridge and house",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "నాన్నా! ఇది మా ఊరు!"
+        },
+        {
+          "speaker": "Chinni",
+          "text": "ఇది మా ఇల్లు!"
+        }
+      ]
+    },
+    {
+      "id": "S033",
+      "scene": "Adventure",
+      "start": 306,
+      "duration": 12,
+      "action": "Toy travels road; take turns driving",
+      "dialogue": []
+    },
+    {
+      "id": "S034",
+      "scene": "Adventure",
+      "start": 318,
+      "duration": 10,
+      "action": "Chinni accidentally knocks bridge; worried",
+      "dialogue": [
+        {
+          "speaker": "Chinni",
+          "text": "అయ్యో! అన్నయ్యా!"
+        }
+      ]
+    },
+    {
+      "id": "S035",
+      "scene": "Adventure",
+      "start": 328,
+      "duration": 12,
+      "action": "Chinnu reassures and rebuilds",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "పర్లేదు చిన్ని! ఇద్దరం మళ్ళీ కడదాం."
+        }
+      ]
+    },
+    {
+      "id": "S036",
+      "scene": "Adventure",
+      "start": 340,
+      "duration": 12,
+      "action": "Amma brings cardboard shop",
+      "dialogue": [
+        {
+          "speaker": "Amma",
+          "text": "మరి మన ఊరికి ఒక దుకాణం కూడా కావాలి కదా!"
+        }
+      ]
+    },
+    {
+      "id": "S037",
+      "scene": "Adventure",
+      "start": 352,
+      "duration": 13,
+      "action": "Family pretend market; exchange imaginary fruit",
+      "dialogue": [
+        {
+          "speaker": "Nanna",
+          "text": "మామిడిపండ్లు ఉన్నాయా?"
+        },
+        {
+          "speaker": "Chinni",
+          "text": "ఉన్నాయి నాన్నా!"
+        }
+      ]
+    },
+    {
+      "id": "S038",
+      "scene": "Adventure",
+      "start": 365,
+      "duration": 10,
+      "action": "Joyful play montage; wide family shot",
+      "dialogue": []
+    },
+    {
+      "id": "S039",
+      "scene": "Realization",
+      "start": 375,
+      "duration": 12,
+      "action": "Golden evening; siblings on swing",
+      "dialogue": []
+    },
+    {
+      "id": "S040",
+      "scene": "Realization",
+      "start": 387,
+      "duration": 12,
+      "action": "Amma asks about day",
+      "dialogue": [
+        {
+          "speaker": "Amma",
+          "text": "చిన్నూ! ఈరోజు బాగా ఆడుకున్నావా?"
+        },
+        {
+          "speaker": "Chinnu",
+          "text": "అవునమ్మా!"
+        }
+      ]
+    },
+    {
+      "id": "S041",
+      "scene": "Realization",
+      "start": 399,
+      "duration": 13,
+      "action": "Chinnu reflects",
+      "dialogue": [
+        {
+          "speaker": "Chinnu",
+          "text": "నేనొక్కడినే ఆడుకున్నప్పుడు అంత సరదాగా లేదు. చిన్ని నాతో ఆడినప్పుడు చాలా బాగుంది!"
+        }
+      ]
+    },
+    {
+      "id": "S042",
+      "scene": "Realization",
+      "start": 412,
+      "duration": 10,
+      "action": "Chinni leans against brother",
+      "dialogue": [
+        {
+          "speaker": "Chinni",
+          "text": "అన్నయ్యతో ఆడుకోవడం నాకు చాలా ఇష్టం!"
+        },
+        {
+          "speaker": "Chinnu",
+          "text": "రేపు కూడా ఆడుకుందాం!"
+        }
+      ]
+    },
+    {
+      "id": "S043",
+      "scene": "Realization",
+      "start": 422,
+      "duration": 8,
+      "action": "Parents exchange smiles",
+      "dialogue": []
+    },
+    {
+      "id": "S044",
+      "scene": "Closing",
+      "start": 430,
+      "duration": 12,
+      "action": "Family sits together; lamps glow; slow pullback",
+      "dialogue": []
+    },
+    {
+      "id": "S045",
+      "scene": "Closing",
+      "start": 442,
+      "duration": 12,
+      "action": "Amma closing moral",
+      "dialogue": [
+        {
+          "speaker": "Amma",
+          "text": "బొమ్మలు పంచుకుంటే ఆట మరింత సరదాగా ఉంటుంది. ప్రేమను పంచుకుంటే ఆనందం మరింత పెరుగుతుంది."
+        }
+      ]
+    },
+    {
+      "id": "S046",
+      "scene": "Closing",
+      "start": 454,
+      "duration": 6,
+      "action": "Original title అమ్మ చెప్పింది; signature theme; fade",
+      "dialogue": []
+    }
+  ]
+}
