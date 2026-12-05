@@ -17,3 +17,5 @@ These preserve actual lessons and proposed implementations, with provenance and 
 
 ## Deep source audit
 [Coverage ledger and checkpoints](audit/README.md) — tracks actual reviewed files and outstanding work.
+
+- [Lemo-Opuscar selective engineering adoption](engineering/lemo-opuscar.md) — deterministic animation, directing, audio and scene QA; proposed tests and licensing boundaries.
